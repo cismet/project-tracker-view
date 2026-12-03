@@ -128,6 +128,14 @@
     "github": "https://github.com/cismet/wupp/milestone/191"
   },
   {
+    "id": "70_VE_E_SOV_VerDIS_Online_Mobile_Verbesserungen",
+    "title": "VE_E_SOV",
+    "description": "Smartphone-Optimierung VerDIS-Online",
+    "tags": ["VerDIS", "angek. Folgeauftrag"],
+    "budget": 12,
+    "github": "https://github.com/cismet/wupp/milestone/193"
+  },
+  {
     "id": "60_ALWIS Kontingent",
     "title": "ALWIS Kontingent",
     "description": "Wartungskontingent",
