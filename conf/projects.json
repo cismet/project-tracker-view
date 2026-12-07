@@ -88,6 +88,14 @@
     "github": "https://github.com/cismet/wupp/milestone/189"
   },
   {
+    "id": "10_VE_E_SOV_VerDIS_Online_Mobile_Verbesserungen",
+    "title": "VE_E_SOV",
+    "description": "Smartphone-Optimierung VerDIS-Online",
+    "tags": ["VerDIS"],
+    "budget": 12,
+    "github": "https://github.com/cismet/wupp/milestone/193"
+  },
+  {
     "id": "70_DZ_B_KON_Konfigurationsmoeglichkeiten_DZ",
     "title": "DZ_B_KON",
     "description": "Konsolidierung der Konfigurationsmöglichkeiten des DigiTal Zwillings",
@@ -126,14 +134,6 @@
     "tags": ["Teilsysteme DZ / TopicMaps (ohne Förderung)", "angek. Folgeauftrag"],
     "budget": 15,
     "github": "https://github.com/cismet/wupp/milestone/191"
-  },
-  {
-    "id": "70_VE_E_SOV_VerDIS_Online_Mobile_Verbesserungen",
-    "title": "VE_E_SOV",
-    "description": "Smartphone-Optimierung VerDIS-Online",
-    "tags": ["VerDIS", "angek. Folgeauftrag"],
-    "budget": 12,
-    "github": "https://github.com/cismet/wupp/milestone/193"
   },
   {
     "id": "60_ALWIS Kontingent",
