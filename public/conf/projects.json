@@ -68,7 +68,7 @@
     "title": "TD_B_OLB-2",
     "description": "OpenData-Selbstentnahmeplattform für Luftbildschrägaufnahmen (2. Folgeauftrag)",
     "tags": ["Teilsysteme DZ / TopicMaps (ohne Förderung)", "angek. Folgeauftrag"],
-    "budget": 35,
+    "budget": 16,
     "github": "https://github.com/cismet/wupp/milestone/168"
   },
   {
