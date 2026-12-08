@@ -1,5 +1,45 @@
 [
   {
+    "id": "10_ES_B_FKP_Gleitender_Einstieg",
+    "title": "ES_B_FKP",
+    "description": "Gleitender Einstieg in den Fachzwilling kommunale Planung",
+    "tags": ["ES"],
+    "budget": 25,
+    "github": "https://github.com/cismet/wupp/milestone/173"
+  },
+  {
+    "id": "10_DZ_B_Z4D_Forschungskooperationsdaten",
+    "title": "DZ_B_Z4D",
+    "description": "Beratung zur Qualifizierung der Forschungskooperationsdaten für Publikationszwecke",
+    "tags": ["DZ"],
+    "budget": 30,
+    "github": "https://github.com/cismet/wupp/milestone/180"
+  },
+  {
+    "id": "10_WU_B_KWB-5_Konsolidierung_WuNDa_Backend",
+    "title": "WU_B_KWB-5",
+    "description": "Konsolidierung WuNDa Backend (5. Folgeauftrag)",
+    "tags": ["WuNDa"],
+    "budget": 30,
+    "github": "https://github.com/cismet/wupp/milestone/178"
+  },
+  {
+    "id": "10_BE_B_BDT-2_BelIS_Desktop_Entwicklung",
+    "title": "BE_B_BDT-2",
+    "description": "BelIS Desktop - Funktionserweiterung und Stabilisierung (2. Folgeauftrag)",
+    "tags": ["BelIS"],
+    "budget": 40,
+    "github": "https://github.com/cismet/wupp/milestone/181"
+  },
+  {
+    "id": "10_LA_E_WLD-2_LagIS-Desktop_RW",
+    "title": "LA_E_WLD-2",
+    "description": "Weiterentwicklung LagIS-Desktop 2026 (2. Folgeauftrag)",
+    "tags": ["LagIS"],
+    "budget": 15,
+    "github": "https://github.com/cismet/wupp/milestone/189"
+  },
+  {
     "id": "10_LA_E_WLD-1_LagIS-Desktop_RW",
     "title": "LA_E_WLD-1",
     "description": "Weiterentwicklung LagIS-Desktop 2026 (1. Folgeauftrag)",
