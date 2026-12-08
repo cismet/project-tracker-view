@@ -40,14 +40,6 @@
     "github": "https://github.com/cismet/wupp/milestone/185"
   },
   {
-    "id": "10_WU_B_EAK-2_Altlastenkataster",
-    "title": "WU_B_EAK-2",
-    "description": "Einsatzunterstützung Altlastenkataster (2. Folgeauftrag)",
-    "tags": ["WuNDa"],
-    "budget": 14,
-    "github": "https://github.com/cismet/wupp/milestone/186"
-  },
-  {
     "id": "10_VE_E_SOV_VerDIS_Online_Mobile_Verbesserungen",
     "title": "VE_E_SOV",
     "description": "Smartphone-Optimierung VerDIS-Online",

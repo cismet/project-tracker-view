@@ -1,5 +1,13 @@
 [
   {
+    "id": "10_WU_B_EAK-2_Altlastenkataster",
+    "title": "WU_B_EAK-2",
+    "description": "Einsatzunterstützung Altlastenkataster (2. Folgeauftrag)",
+    "tags": ["WuNDa"],
+    "budget": 14,
+    "github": "https://github.com/cismet/wupp/milestone/186"
+  },
+  {
     "id": "10_ES_B_FKP_Gleitender_Einstieg",
     "title": "ES_B_FKP",
     "description": "Gleitender Einstieg in den Fachzwilling kommunale Planung",
