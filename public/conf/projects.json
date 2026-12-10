@@ -48,20 +48,20 @@
     "github": "https://github.com/cismet/wupp/milestone/193"
   },
   {
+    "id": "10_TD_B_OLB-2",
+    "title": "TD_B_OLB-2",
+    "description": "OpenData-Selbstentnahmeplattform für Luftbildschrägaufnahmen (2. Folgeauftrag)",
+    "tags": ["Teilsysteme DZ / TopicMaps (ohne Förderung)"],
+    "budget": 16,
+    "github": "https://github.com/cismet/wupp/milestone/168"
+  },
+  {
     "id": "70_DZ_B_KON_Konfigurationsmoeglichkeiten_DZ",
     "title": "DZ_B_KON",
     "description": "Konsolidierung der Konfigurationsmöglichkeiten des DigiTal Zwillings",
     "tags": ["DZ", "angek. Folgeauftrag"],
     "budget": 50,
     "github": "https://github.com/cismet/wupp/milestone/171"
-  },
-  {
-    "id": "70_TD_B_OLB-2",
-    "title": "TD_B_OLB-2",
-    "description": "OpenData-Selbstentnahmeplattform für Luftbildschrägaufnahmen (2. Folgeauftrag)",
-    "tags": ["Teilsysteme DZ / TopicMaps (ohne Förderung)", "angek. Folgeauftrag"],
-    "budget": 16,
-    "github": "https://github.com/cismet/wupp/milestone/168"
   },
   {
     "id": "70_DZ_B_FZW-1_Beratung_konzept_Entwicklung_FZ",
