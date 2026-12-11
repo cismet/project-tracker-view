@@ -88,6 +88,14 @@
     "github": "https://github.com/cismet/wupp/milestone/191"
   },
   {
+    "id": "70_WU_E_DBV-1_Digitales_Baulastenverzeichnis",
+    "title": "WU_E_DBV-1",
+    "description": "Digitales Baulastenverzeichnis (Entwicklung)",
+    "tags": ["WuNDa", "angek. Folgeauftrag"],
+    "budget": 73,
+    "github": "https://github.com/cismet/wupp/milestone/195"
+  },
+  {
     "id": "60_ALWIS Kontingent",
     "title": "ALWIS Kontingent",
     "description": "Wartungskontingent",
