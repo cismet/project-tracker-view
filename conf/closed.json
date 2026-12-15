@@ -1,5 +1,13 @@
 [
   {
+    "id": "10_TD_B_OLB-2",
+    "title": "TD_B_OLB-2",
+    "description": "OpenData-Selbstentnahmeplattform für Luftbildschrägaufnahmen (2. Folgeauftrag)",
+    "tags": ["Teilsysteme DZ / TopicMaps (ohne Förderung)"],
+    "budget": 16,
+    "github": "https://github.com/cismet/wupp/milestone/168"
+  },
+  {
     "id": "10_WU_B_EAK-2_Altlastenkataster",
     "title": "WU_B_EAK-2",
     "description": "Einsatzunterstützung Altlastenkataster (2. Folgeauftrag)",
