@@ -1,5 +1,13 @@
 [
   {
+    "id": "10_VE_E_SOV_VerDIS_Online_Mobile_Verbesserungen",
+    "title": "VE_E_SOV",
+    "description": "Smartphone-Optimierung VerDIS-Online",
+    "tags": ["VerDIS"],
+    "budget": 12,
+    "github": "https://github.com/cismet/wupp/milestone/193"
+  },
+  {
     "id": "10_TD_B_OLB-2",
     "title": "TD_B_OLB-2",
     "description": "OpenData-Selbstentnahmeplattform für Luftbildschrägaufnahmen (2. Folgeauftrag)",
