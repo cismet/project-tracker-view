@@ -40,6 +40,14 @@
     "github": "https://github.com/cismet/wupp/milestone/185"
   },
   {
+    "id": "10_TD_E_WEK_Weiterentwicklung_Komponenten",
+    "title": "TD_E_WEK",
+    "description": "Weiterentwicklung eingeführter Komponenten",
+    "tags": ["Teilsysteme DZ / TopicMaps (ohne Förderung)"],
+    "budget": 50,
+    "github": "https://github.com/cismet/wupp/milestone/191"
+  },
+  {
     "id": "70_DZ_B_KON_Konfigurationsmoeglichkeiten_DZ",
     "title": "DZ_B_KON",
     "description": "Konsolidierung der Konfigurationsmöglichkeiten des DigiTal Zwillings",
@@ -62,14 +70,6 @@
     "tags": ["DZ", "angek. Folgeauftrag"],
     "budget": 25,
     "github": "https://github.com/cismet/wupp/milestone/190"
-  },
-  {
-    "id": "70_TD_E_WEK_Weiterentwicklung_Komponenten",
-    "title": "TD_E_WEK",
-    "description": "Weiterentwicklung eingeführter Komponenten",
-    "tags": ["Teilsysteme DZ / TopicMaps (ohne Förderung)", "angek. Folgeauftrag"],
-    "budget": 50,
-    "github": "https://github.com/cismet/wupp/milestone/191"
   },
   {
     "id": "70_WU_E_DBV-1_Digitales_Baulastenverzeichnis",
