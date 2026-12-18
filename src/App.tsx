@@ -8,7 +8,7 @@ import { Progress } from "@/components/ui/progress";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faGithub } from "@fortawesome/free-brands-svg-icons";
 import { faTableCells } from "@fortawesome/free-solid-svg-icons";
-import { createMarkdownTableFromProjectData } from "./lib/utils";
+import { createMarkdownTableFromProjectData, kontingentYear } from "./lib/utils";
 
 interface Project {
   id: string;
@@ -20,6 +20,7 @@ interface Project {
   isLoading?: boolean;
   balance?: number;
   progress?: number;
+  remaining?: number;
   details?: string;
   github?: string;
   hideDetails?: boolean;
@@ -142,6 +143,13 @@ export default function Component() {
         project.progress = undefined;
       } else {
         project.progress = progress;
+      }
+      if (project.tags.includes("Kontingent")) {
+        // Share of this year's available days already used, see kontingentYear().
+        const k = kontingentYear(data, new Date().getFullYear());
+        project.progress =
+          k.available > 0 ? (k.used / k.available) * 100 : k.used > 0 ? 100 : 0;
+        project.remaining = k.remaining;
       }
       project.balance = balance;
       project.visible = true;
@@ -373,12 +381,14 @@ export default function Component() {
                           </div>
                         )}
                     </div>
-                    {project?.progress !== 0 &&
-                      project?.progress !== undefined && (
+                    {project?.progress !== undefined &&
+                      (project.progress !== 0 ||
+                        project.remaining !== undefined) && (
                         <div className="text-gray-500 dark:text-gray-500">
                           (ca.{" "}
                           {Math.round(
-                            ((100 - project.progress) / 100) * project.budget
+                            project.remaining ??
+                              ((100 - project.progress) / 100) * project.budget
                           )}{" "}
                           MT verbleibend)
                         </div>

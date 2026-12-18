@@ -57,3 +57,29 @@ function getFormatedWorkingHours(workingHours: number): string {
 
   return `${sign}${hours}:${minutes.toString().padStart(2, "0")}h`;
 }
+
+// A maintenance contingent (tag "Kontingent") gets new days every year and may get
+// project remainders moved in, so its balance is a credit spanning several years and
+// does not fit (balance + budget) / budget. Per calendar year instead: negative hours
+// on 1 or 2 January are the yearly inflow, other negative hours are transfers,
+// positive hours are used; whatever is left carries into the next year, credit and
+// debt alike. Same rule as the Rahmenvertrag page of the business dashboard.
+export function kontingentYear(
+  entries: { day?: string; workinghours: number | string }[],
+  year: number
+) {
+  let carry = 0;
+  let available = 0;
+  let used = 0;
+  for (const entry of entries) {
+    const day = String(entry.day || "");
+    const y = parseInt(day.slice(0, 4), 10);
+    const mt = parseFloat(String(entry.workinghours)) / 8;
+    if (isNaN(y) || isNaN(mt) || y > year) continue;
+    if (y < year) carry -= mt;
+    else if (mt < 0) available -= mt;
+    else used += mt;
+  }
+  available += carry;
+  return { available, used, remaining: available - used };
+}
