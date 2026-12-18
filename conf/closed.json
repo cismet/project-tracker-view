@@ -1,5 +1,21 @@
 [
   {
+    "id": "10_TD_E_GA1-5_Laufende_Konsolidierung",
+    "title": "TD_E_GA1-5",
+    "description": "Laufende Konsolidierung Generische Applikation für den DigiTal Zwilling (Stufe 1, fünfter Folgeauftrag)",
+    "tags": ["Teilsysteme DZ / TopicMaps (ohne Förderung)"],
+    "budget": 30,
+    "github": "https://github.com/cismet/wupp/milestone/182"
+  },
+  {
+    "id": "10_TD_B_VTI-4_MapLibre",
+    "title": "TD_B_VTI-4",
+    "description": "Beratung zur Integration von Vector Tiles und MapLibre (4. Folgeauftrag)",
+    "tags": ["Teilsysteme DZ / TopicMaps (ohne Förderung)"],
+    "budget": 30,
+    "github": "https://github.com/cismet/wupp/milestone/183"
+  },
+  {
     "id": "10_VE_E_SOV_VerDIS_Online_Mobile_Verbesserungen",
     "title": "VE_E_SOV",
     "description": "Smartphone-Optimierung VerDIS-Online",
