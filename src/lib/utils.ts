@@ -83,3 +83,11 @@ export function kontingentYear(
   available += carry;
   return { available, used, remaining: available - used };
 }
+
+// Person-days for the cards: whole days, but one decimal below one day, so half
+// a day overdrawn does not read as "ca. 0".
+export function formatPT(value: number) {
+  return value > 0 && value < 1
+    ? value.toLocaleString("de-DE", { maximumFractionDigits: 1 })
+    : String(Math.round(value));
+}

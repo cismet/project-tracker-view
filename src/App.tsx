@@ -8,7 +8,7 @@ import { Progress } from "@/components/ui/progress";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faGithub } from "@fortawesome/free-brands-svg-icons";
 import { faTableCells } from "@fortawesome/free-solid-svg-icons";
-import { createMarkdownTableFromProjectData, kontingentYear } from "./lib/utils";
+import { createMarkdownTableFromProjectData, formatPT, kontingentYear } from "./lib/utils";
 
 interface Project {
   id: string;
@@ -383,21 +383,26 @@ export default function Component() {
                     </div>
                     {project?.progress !== undefined &&
                       (project.progress !== 0 ||
-                        project.remaining !== undefined) && (
-                        <div className="text-gray-500 dark:text-gray-500">
-                          (ca.{" "}
-                          {Math.round(
-                            project.remaining ??
-                              ((100 - project.progress) / 100) * project.budget
-                          )}{" "}
-                          MT verbleibend)
-                        </div>
-                      )}
+                        project.remaining !== undefined) &&
+                      (() => {
+                        const rest =
+                          project.remaining ??
+                          ((100 - project.progress) / 100) * project.budget;
+                        return rest < 0 ? (
+                          <div className="text-red-600">
+                            (ca. {formatPT(-rest)} PT überzogen)
+                          </div>
+                        ) : (
+                          <div className="text-gray-500 dark:text-gray-500">
+                            (ca. {formatPT(rest)} PT verbleibend)
+                          </div>
+                        );
+                      })()}
                     {project.progress === undefined &&
                       project.balance !== undefined &&
                       !isNaN(project.balance) && (
                         <div className="text-gray-500 dark:text-gray-500">
-                          (ca. {Math.round(project.balance / 8)} MT)
+                          (ca. {Math.round(project.balance / 8)} PT)
                         </div>
                       )}
                     <span className={project.id.startsWith("70_") ? "text-gray-500" : ""}>{project.description}</span>
